@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -88,7 +90,8 @@ the notes of the version's GitHub Release.
 - "Test the connection" button with a summary of the account.
 - Feature names in French or English.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-flo/releases/tag/v0.1.1
