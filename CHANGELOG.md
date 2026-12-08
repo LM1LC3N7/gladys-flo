@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for Flo by Moen completed (README, docs, third-party notices); no logo, the Moen legal notice forbids it
@@ -94,7 +96,8 @@ the notes of the version's GitHub Release.
 - "Test the connection" button with a summary of the account.
 - Feature names in French or English.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/LM1LC3N7/gladys-flo/compare/v0.1.1...v0.1.2
