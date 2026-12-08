@@ -101,5 +101,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 ([LICENSE](LICENSE)); the ported aioflo logic is MIT
-([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Flo by Moen and Moen are
-trademarks of Moen Incorporated; this project is not affiliated with Moen.
+([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Flo by Moen, Moen and their logos are trademarks of Moen Incorporated. This integration is unofficial and is not affiliated with, endorsed or sponsored by Moen Incorporated.

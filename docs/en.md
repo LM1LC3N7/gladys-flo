@@ -191,5 +191,4 @@ and never reaches a log. The only file written to `/data` (`flo-seen.json`)
 holds the alert counts and the "water detected" state of each device, no
 secret.
 
-Flo by Moen and Moen are trademarks of Moen Incorporated (Fortune Brands); this
-integration is not affiliated with Moen.
+Flo by Moen, Moen and their logos are trademarks of Moen Incorporated. This integration is unofficial and is not affiliated with, endorsed or sponsored by Moen Incorporated.

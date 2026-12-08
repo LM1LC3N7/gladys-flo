@@ -210,5 +210,4 @@ mémoire et n'apparaît dans aucun journal. Le seul fichier écrit dans `/data`
 (`flo-seen.json`) contient les compteurs d'alertes et l'état « eau détectée »
 de chaque appareil, sans aucun secret.
 
-Flo by Moen et Moen sont des marques de Moen Incorporated (Fortune Brands) ;
-cette intégration est sans lien avec Moen.
+Flo by Moen, Moen et leurs logos sont des marques de Moen Incorporated. Cette intégration est non officielle, sans lien avec Moen Incorporated ni approuvée par Moen Incorporated.

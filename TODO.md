@@ -202,3 +202,4 @@ up to date at the end of every milestone.
   first patch release gives 0.1.1.
 - **Not checked by this session**: duplicates in the store / the core / the
   forum thread (done by the pipeline before the wave).
+- 2026-12-08 — Logo: forbidden; https://www.moen.com/pages/legal-notice: no use of Moen trademarks or logos without prior written consent. Trademark notice completed. Holder read there and in the footer: Moen Incorporated (Fortune Brands dropped, not read).

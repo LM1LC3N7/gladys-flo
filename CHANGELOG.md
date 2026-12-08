@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Flo by Moen completed (README, docs, third-party notices); no logo, the Moen legal notice forbids it
+
 ## [0.2.1] - 2026-12-03
 
 ### Security
